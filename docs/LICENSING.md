@@ -1,5 +1,7 @@
 # Trial and licence
 
+> **Free, with no order** ([Free Use Addendum](https://github.com/zyvorai/work-journal/blob/main/FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 ## What the app does
 
 - **No key:** everything works. The status line reads *No licence: Work Journal keeps working, free trial keys available*.
@@ -20,4 +22,4 @@ Work Journal is a paid app. For a licence, contact [sales@zyvor.dev](mailto:sale
 
 ## Terms
 
-This repository is licensed under the Zyvor Production Licence v2.0 (see `LICENSE`). A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order. The Work Journal source code is private; this repository holds the documentation, website and downloads.
+This repository is licensed under the Zyvor Production Licence v2.0 (see `LICENSE`). Under the [Free Use Addendum](https://github.com/zyvorai/work-journal/blob/main/FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed. The Work Journal source code is private; this repository holds the documentation, website and downloads.
