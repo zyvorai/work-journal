@@ -87,3 +87,7 @@ lists only `app-sandbox`, `files.user-selected.read-write` and `files.bookmarks.
 **The Work Journal source code is private.** This repository holds the documentation, website and downloads.
 
 Copyright © 2026 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
+
+## License
+
+**Free, with no order** ([Work Journal Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
