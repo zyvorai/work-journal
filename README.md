@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/work-journal-banner-dark.png">
-  <img src="docs/social/work-journal-banner-light.png" width="840" alt="Work Journal: a quiet log of your workday. Stays on your Mac, encrypted.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Work Journal: a quiet log of your workday. Stays on your Mac, encrypted.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/work-journal?label=release&color=0071e3)](https://github.com/zyvorai/work-journal/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
