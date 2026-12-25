@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Work Journal: a quiet log of your workday. Stays on your Mac, encrypted.">
 
+<p align="center"><b>Answer &quot;what did I do today?&quot; without sending your day to anyone.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/work-journal?label=release&color=0071e3)](https://github.com/zyvorai/work-journal/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -27,15 +29,58 @@ You need macOS 27 or later on Apple silicon. You do not need a key to use the ap
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **App timeline** | Which app is in front, and when, from the system's frontmost-app notifications. No window titles, no URLs, no screen recording. |
-| **File activity** | File names and paths only, never contents, in folders you choose. Build output, `.git` and similar noise are ignored. |
-| **Time away** | Sleep, lock, the screen saver and 5 idle minutes end a session. |
-| **The day at a glance** | Sidebar of days, active time, apps and files tiles, a summary, time per app and a timeline. |
-| **On-device summaries** | A template summary is always there; **Summarize on-device** uses Apple's Foundation Models framework where your Mac has it. The window says which one you are reading. |
-| **Exports** | Markdown (standup), timesheet CSV and files CSV, for this day or the last 7 days. |
-| **Encrypted** | One AES-256-GCM file per day; the key lives only in your Keychain. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**App timeline**<br>
+Which app is in front, and when, from the system's frontmost-app notifications. No window titles, no URLs, no screen recording.
+
+</td>
+<td width="50%" valign="top">
+
+**File activity**<br>
+File names and paths only, never contents, in folders you choose. Build output, `.git` and similar noise are ignored.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Time away**<br>
+Sleep, lock, the screen saver and 5 idle minutes end a session.
+
+</td>
+<td width="50%" valign="top">
+
+**The day at a glance**<br>
+Sidebar of days, active time, apps and files tiles, a summary, time per app and a timeline.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**On-device summaries**<br>
+A template summary is always there; **Summarize on-device** uses Apple's Foundation Models framework where your Mac has it. The window says which one you are reading.
+
+</td>
+<td width="50%" valign="top">
+
+**Exports**<br>
+Markdown (standup), timesheet CSV and files CSV, for this day or the last 7 days.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Encrypted**<br>
+One AES-256-GCM file per day; the key lives only in your Keychain.
+
+</td>
+</tr>
+</table>
 
 **Checkable privacy.** The app is sandboxed, with no network entitlement:
 
@@ -44,6 +89,20 @@ codesign -d --entitlements :- /Applications/WorkJournal.app
 ```
 
 lists only `app-sandbox`, `files.user-selected.read-write` and `files.bookmarks.app-scope`. See [docs/PRIVACY.md](docs/PRIVACY.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["frontmost-app<br/>notifications"] --> E
+  F["FSEvents on folders<br/>you choose"] --> E
+  S["sleep, lock, idle<br/>markers"] --> E["one AES-256-GCM<br/>file per day"]
+  K["key in your Keychain"] -.-> E
+  E --> J["sessions + timeline"]
+  J --> X["summary, Markdown,<br/>timesheet CSV, files CSV"]
+```
+
+[Details](docs/HOW-IT-WORKS.md)
 
 ## Limits
 
