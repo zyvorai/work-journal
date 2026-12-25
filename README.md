@@ -1,57 +1,46 @@
 <div align="center">
 
-<img src="social/og.png" width="840" alt="Zyvor Work Journal: a quiet log of your workday. The app window shows invented sample data." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/work-journal-banner-dark.png">
+  <img src="docs/social/work-journal-banner-light.png" width="840" alt="Work Journal: a quiet log of your workday. Stays on your Mac, encrypted.">
+</picture>
 
-# Work Journal
+[![Release](https://img.shields.io/github/v/release/zyvorai/work-journal?label=release&color=0071e3)](https://github.com/zyvorai/work-journal/releases)
+[![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
-### A quiet log of your workday.
-
-Which app was in front, which files changed in the folders you choose, turned into a timeline, a summary, a timesheet or a standup note. Encrypted on your Mac, sandboxed, no network entitlement.
-
-<br />
-
-**[Download the 30-day trial](https://github.com/zyvorai/work-journal/releases/tag/v0.1.1)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/work-journal/) &nbsp;·&nbsp; [Docs](docs/README.md) &nbsp;·&nbsp; Licences: [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Work%20Journal%20licence)
-
-`WorkJournal-0.1.1.dmg` · macOS 27 or later · Apple silicon · Developer ID signed and notarized
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Website](https://zyvorai.github.io/work-journal/) &nbsp;·&nbsp; [Documentation](docs/README.md) &nbsp;·&nbsp; [Privacy](docs/PRIVACY.md)
 
 </div>
 
----
+Which app was in front, which files changed in the folders you choose, turned into a timeline, a summary, a timesheet or a standup note. Encrypted on your Mac, sandboxed, no network entitlement.
 
-## Download (trial)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-dark-overview.png">
+  <img src="docs/ux/native-light-overview.png" alt="The overview window with a day's apps, files and summary (invented sample data)." width="100%">
+</picture>
 
-| | |
-| --- | --- |
-| **Get it** | [Work Journal 0.1.1](https://github.com/zyvorai/work-journal/releases/tag/v0.1.1): `WorkJournal-0.1.1.dmg` (the SHA-256 is in the release notes and in `WorkJournal-0.1.1.dmg.sha256`) |
-| **30-day trial key** | **sales@zyvor.dev**. Enter it under **Licence…** in the menu-bar menu. You do not need a key to use the app. |
-| **Requirements** | macOS 27 or later, Apple silicon |
-| **Notarized** | Developer ID signed and notarized by Apple |
+*A real app window rendered with invented sample data, not a capture of anyone's journal.*
 
-Open the DMG and drag Work Journal to Applications. Install steps: [docs/INSTALL.md](docs/INSTALL.md).
+## Quickstart
 
-## See it
+1. Download the DMG from the [latest release](https://github.com/zyvorai/work-journal/releases/latest). Developer ID signed and notarized by Apple; the SHA-256 is in the release notes and the `.sha256` file.
+2. Open the DMG and drag Work Journal to Applications. Install steps: [docs/INSTALL.md](docs/INSTALL.md).
 
-*These are the real app windows rendered with invented sample data. They are not captures of anyone's journal.*
+You need macOS 27 or later on Apple silicon. You do not need a key to use the app.
 
-| Overview | Timeline |
-| --- | --- |
-| <img src="docs/ux/native-dark-overview.png" alt="Overview, dark, sample data" width="420" /> | <img src="docs/ux/native-dark-timeline.png" alt="Timeline, dark, sample data" width="420" /> |
-| <img src="docs/ux/native-light-overview.png" alt="Overview, light, sample data" width="420" /> | <img src="docs/ux/native-light-timeline.png" alt="Timeline, light, sample data" width="420" /> |
+## What you get
 
-| Files | Empty state | Welcome |
-| --- | --- | --- |
-| <img src="docs/ux/native-light-files.png" alt="Files touched, light, sample data" width="280" /> | <img src="docs/ux/native-dark-empty.png" alt="Empty state, dark" width="280" /> | <img src="docs/ux/native-light-welcome.png" alt="Welcome window, light" width="280" /> |
+| Feature | What it does |
+|---|---|
+| **App timeline** | Which app is in front, and when, from the system's frontmost-app notifications. No window titles, no URLs, no screen recording. |
+| **File activity** | File names and paths only, never contents, in folders you choose. Build output, `.git` and similar noise are ignored. |
+| **Time away** | Sleep, lock, the screen saver and 5 idle minutes end a session. |
+| **The day at a glance** | Sidebar of days, active time, apps and files tiles, a summary, time per app and a timeline. |
+| **On-device summaries** | A template summary is always there; **Summarize on-device** uses Apple's Foundation Models framework where your Mac has it. The window says which one you are reading. |
+| **Exports** | Markdown (standup), timesheet CSV and files CSV, for this day or the last 7 days. |
+| **Encrypted** | One AES-256-GCM file per day; the key lives only in your Keychain. |
 
-## What it does
-
-- **Records which app is in front, and when.** From the system's frontmost-app notifications. No window titles, no URLs, no screen recording.
-- **Logs file activity in folders you choose.** File names and paths only, never contents. Build output, `.git` and similar noise are ignored.
-- **Does not count time away.** Sleep, lock, the screen saver and 5 idle minutes end a session.
-- **Shows the day.** Sidebar of days, active time, apps and files tiles, a summary, time per app and a timeline.
-- **Summarizes on your Mac.** A template summary is always there; **Summarize on-device** uses Apple's Foundation Models framework where your Mac has it. The window says which one you are reading.
-- **Exports.** Markdown (standup), timesheet CSV and files CSV, for this day or the last 7 days.
-- **Encrypted.** One AES-256-GCM file per day; the key lives only in your Keychain.
-- **Checkable privacy.** Sandboxed, with no network entitlement:
+**Checkable privacy.** The app is sandboxed, with no network entitlement:
 
 ```
 codesign -d --entitlements :- /Applications/WorkJournal.app
@@ -59,11 +48,9 @@ codesign -d --entitlements :- /Applications/WorkJournal.app
 
 lists only `app-sandbox`, `files.user-selected.read-write` and `files.bookmarks.app-scope`. See [docs/PRIVACY.md](docs/PRIVACY.md).
 
-## Requirements and limits
+## Limits
 
-- macOS 27 or later, Apple silicon.
-- It records which app is in front, not what you do inside it. File activity is limited to the folders you choose.
-- Early release (0.1.1). Beyond its automated self-tests, the interface click-through, the folder picker, launch at login, VoiceOver and a clean-Mac install have not been tested by us.
+It records which app is in front, not what you do inside it. File activity is limited to the folders you choose. This is an early release: beyond its automated self-tests, the interface click-through, the folder picker, launch at login, VoiceOver and a clean-Mac install have not been tested by us.
 
 ## Trial and licence
 
@@ -73,16 +60,11 @@ lists only `app-sandbox`, `files.user-selected.read-write` and `files.bookmarks.
 
 ## Documentation
 
-| Doc | Topic |
-| --- | --- |
-| [Website](https://zyvorai.github.io/work-journal/) | The product page and docs |
-| [Install](docs/INSTALL.md) | Download, verify, install, uninstall |
-| [How it works](docs/HOW-IT-WORKS.md) | Recording, storage, summaries, shortcuts |
-| [Privacy](docs/PRIVACY.md) | What is and is not recorded, and how to verify it |
-| [Exports](docs/EXPORTS.md) | Markdown and CSV formats |
-| [Trial and licence](docs/LICENSING.md) | Trial key, status line, terms |
-| [FAQ](docs/FAQ.md) | Common questions |
-| [Changelog](CHANGELOG.md) · [Security](SECURITY.md) | Release notes, reporting (security@zyvor.dev) |
+| Topic | Pages |
+|---|---|
+| Start | [Install](docs/INSTALL.md) · [How it works](docs/HOW-IT-WORKS.md) · [FAQ](docs/FAQ.md) |
+| Data | [Privacy](docs/PRIVACY.md) · [Exports](docs/EXPORTS.md) |
+| Project | [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Trial and licence](docs/LICENSING.md) |
 
 **The Work Journal source code is private.** This repository holds the documentation, website and downloads.
 
