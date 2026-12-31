@@ -20,6 +20,8 @@ Which app was in front, which files changed in the folders you choose, turned in
 
 *A real app window rendered with invented sample data, not a capture of anyone's journal.*
 
+> **Mac App Store:** *Zyvor Work Journal* has been submitted to Apple and is awaiting review, so it is not available there yet. The store edition has its own [privacy policy](https://zyvorai.github.io/work-journal/privacy.html).
+
 ## Quickstart
 
 1. Download the DMG from the [latest release](https://github.com/zyvorai/work-journal/releases/latest). Developer ID signed and notarized by Apple; the SHA-256 is in the release notes and the `.sha256` file.
