@@ -21,7 +21,7 @@ Work Journal is App Sandboxed and ships without `com.apple.security.network.clie
 codesign -d --entitlements :- /Applications/WorkJournal.app
 ```
 
-Output for the 0.1.1 release:
+Output for the 0.1.2 release:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -43,8 +43,8 @@ Three entitlements: the sandbox, access to folders you pick in the picker, and a
 ## Verify: the download is the notarized build
 
 ```
-shasum -a 256 -c WorkJournal-0.1.1.dmg.sha256
-spctl -a -t open --context context:primary-signature -v WorkJournal-0.1.1.dmg
+shasum -a 256 -c WorkJournal-0.1.2.dmg.sha256
+spctl -a -t open --context context:primary-signature -v WorkJournal-0.1.2.dmg
 codesign --verify --deep --strict --verbose=2 /Applications/WorkJournal.app
 ```
 
