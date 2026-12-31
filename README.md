@@ -92,6 +92,17 @@ codesign -d --entitlements :- /Applications/WorkJournal.app
 
 lists only `app-sandbox`, `files.user-selected.read-write` and `files.bookmarks.app-scope`. See [docs/PRIVACY.md](docs/PRIVACY.md).
 
+## Coming in the next version
+
+These are not released yet: they are not in the current download or in the Mac App Store submission that is awaiting review.
+
+- **Weekly report.** Totals, day-by-day bars, apps, files and a comparison with the week before. Copy it or save it as Markdown.
+- **Search.** Search app, file and folder names across all the days in your journal.
+- **Pinned days.** Pin a day to keep it beyond the retention period, until you unpin it or delete all data.
+- **Daily goal.** An optional goal for active time, with progress in the window and the menu bar.
+- **Quick copy.** Copy a summary, Markdown, timesheet CSV, file names or paths. The menu bar lists today’s top apps and copies today’s summary or the last 7 days.
+- **Fix: quitting.** Quitting the app ends the open session, so time while it is not running is not counted as work.
+
 ## How it works
 
 ```mermaid
