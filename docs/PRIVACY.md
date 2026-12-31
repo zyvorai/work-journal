@@ -56,6 +56,14 @@ Day files are AES-256-GCM sealed with a random 256-bit key held only in your Key
 
 Exports are plain text. They are written only where you choose in the save panel, and are then your responsibility.
 
+## Coming in the next version
+
+Not released yet: this is not in the current download or in the Mac App Store submission that is awaiting review.
+
+- Copy actions put what you choose (a summary, Markdown, timesheet CSV, an app's name and time, file names or paths) on the clipboard. Work Journal still does not record what is on the clipboard.
+- Days you pin are kept beyond your retention setting, until you unpin them or delete all data.
+- The dates of pinned days and your daily goal are stored in the app's preferences, not in the encrypted day files.
+
 ## Not verified by us
 
 VoiceOver labels are provided in the Journal window but have not been tested with VoiceOver in this release. The privacy claims above are about this app; Apple's on-device model is Apple's framework.

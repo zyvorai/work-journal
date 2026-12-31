@@ -24,6 +24,14 @@ An app session ends when the Mac sleeps, the screen sleeps or locks, the screen 
 - Events are written about every 30 seconds and when you quit.
 - Days older than your retention setting (30 days, 90 days (default), 1 year or forever) are deleted when the app starts.
 
+## Coming in the next version
+
+Not released yet: this is not in the current download or in the Mac App Store submission that is awaiting review.
+
+- Copy actions put what you choose (a summary, Markdown, timesheet CSV, an app's name and time, file names or paths) on the clipboard. Work Journal still does not record what is on the clipboard.
+- Days you pin are kept beyond your retention setting, until you unpin them or delete all data.
+- The dates of pinned days and your daily goal are stored in the app's preferences, not in the encrypted day files.
+
 ## From events to a day
 
 The Journal window turns the events into sessions per app (adjacent sessions of the same app are merged), time per app, a timeline (sessions shorter than a minute are left out of the timeline, not out of the totals), and the files touched per folder.
