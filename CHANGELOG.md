@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.2 - 2026-12-06
+
+- Exported files are named after your local day, and a failed write is reported instead of passing silently.
+- The README and in-app wording state the 30-day evaluation clearly.
+
 ## v0.1.1 - 2026-11-20
 
 First public release. The Mac app, notarized, with a 30-day trial key. Requires macOS 27 or later (Apple silicon).

@@ -7,14 +7,14 @@
 
 ## 1. Download and verify
 
-Download [WorkJournal-0.1.1.dmg](https://github.com/zyvorai/work-journal/releases/download/v0.1.1/WorkJournal-0.1.1.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/work-journal/releases/tag/v0.1.1). The DMG is Developer ID signed and notarized by Apple.
+Download [WorkJournal-0.1.2.dmg](https://github.com/zyvorai/work-journal/releases/download/v0.1.2/WorkJournal-0.1.2.dmg) and its `.sha256` file from the [release page](https://github.com/zyvorai/work-journal/releases/tag/v0.1.2). The DMG is Developer ID signed and notarized by Apple.
 
 ```
-shasum -a 256 -c WorkJournal-0.1.1.dmg.sha256
-xcrun stapler validate WorkJournal-0.1.1.dmg
+shasum -a 256 -c WorkJournal-0.1.2.dmg.sha256
+xcrun stapler validate WorkJournal-0.1.2.dmg
 ```
 
-The SHA-256 of this release is `cc71cf0a9fcb1d184faec85e3d912e3d4a444675e35f1388909453c6b8488c69`.
+The SHA-256 of this release is `2f71d43fe1d6a68ce0b196ea5ce00401fb64431d34f17c60838954397e79c3aa`.
 
 ## 2. Install
 
