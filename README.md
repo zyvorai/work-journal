@@ -131,7 +131,7 @@ It records which app is in front, not what you do inside it. File activity is li
 
 **The Work Journal source code is private.** This repository holds the documentation, website and downloads.
 
-Copyright © 2026 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
+Copyright © 2027 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
 
 ## Licence
 
